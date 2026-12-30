@@ -22,10 +22,17 @@ function log(event, user, how) {
 }
 /* How did the password get into the box? Useful for telling autofill from manual entry. */
 function watch(input) {
-  let keys = 0, pasted = false;
-  input.addEventListener('keydown', e => { if (e.isTrusted && e.key.length === 1 && !e.metaKey && !e.ctrlKey) keys++; });
+  /* Count single characters added by a real person. Works with phone keyboards, which often send no key names. */
+  let typed = 0, pasted = false, last = input.value.length;
+  input.addEventListener('input', e => {
+    const n = input.value.length;
+    if (n === 0) { typed = 0; pasted = false; }
+    else if (e.isTrusted && n === 1) { typed = 1; pasted = false; }   /* started again over the old text */
+    else if (e.isTrusted && n - last === 1) typed++;
+    last = n;
+  });
   input.addEventListener('paste', () => { pasted = true; });
-  return () => pasted ? 'pasted' : keys >= input.value.length && input.value ? 'typed' : 'filled';
+  return () => pasted ? 'pasted' : input.value && typed >= input.value.length ? 'typed' : 'filled';
 }
 function say(text, ok) { const m = $('msg'); m.textContent = text; m.className = 'msg ' + (ok ? 'ok' : 'err'); }
 function goodPw(a, b) {
