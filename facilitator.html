@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Facilitator page | Larkfield Test Club</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="facilitator">
+<div class="notice">Student study test site. Fictional service: never enter a real password.</div>
+<header><strong>Larkfield Test Club</strong><a href="signup.html">Create account</a><a href="login.html">Sign in</a></header>
+<main class="wide"><div class="card">
+<h1>Facilitator page</h1>
+<p id="msg" class="msg" role="status"></p>
+<p>Events on this device only. Passwords are never recorded. "Filled" means the password was put in by a password manager or browser, not typed or pasted.</p>
+<div class="scroll"><table><thead><tr><th>Time</th><th>Event</th><th>Username</th><th>Password entry</th></tr></thead><tbody id="rows"></tbody></table></div>
+<button id="save" type="button">Download events (CSV)</button>
+<button id="reset" class="plain" type="button">Reset this device for the next session</button>
+</div></main>
+
+<script src="app.js"></script>
+</body>
+</html>

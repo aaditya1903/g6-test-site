@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your account | Larkfield Test Club</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="account">
+<div class="notice">Student study test site. Fictional service: never enter a real password.</div>
+<header><strong>Larkfield Test Club</strong><a href="signup.html">Create account</a><a href="login.html">Sign in</a></header>
+<main><div class="card">
+<h1>Your account</h1>
+<p id="msg" class="msg" role="status"></p>
+<p>Signed in as <strong id="who"></strong>.</p>
+<p id="change"><a href="change-password.html">Change password</a></p>
+<div id="phone"><h2 style="font-size:19px">Use this account on your phone</h2>
+<p>Scan this code with your phone camera, then sign in there. Scan it again after changing your password.</p><div id="qr"></div></div>
+<button id="out" class="plain" type="button">Sign out</button>
+</div></main>
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

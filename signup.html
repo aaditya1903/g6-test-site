@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Create account | Larkfield Test Club</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="signup">
+<div class="notice">Student study test site. Fictional service: never enter a real password.</div>
+<header><strong>Larkfield Test Club</strong><a href="signup.html">Create account</a><a href="login.html">Sign in</a></header>
+<main><div class="card">
+<h1>Create account</h1>
+<p id="msg" class="msg" role="status"></p>
+<form id="form" method="post">
+<label for="username">Username</label>
+<input id="username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+<label for="password">Password</label>
+<input id="password" name="password" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" required>
+<p class="hint">At least 8 characters.</p>
+<label for="confirm">Confirm password</label>
+<input id="confirm" name="confirm" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" required>
+<button type="submit">Create account</button>
+</form>
+</div></main>
+
+<script src="app.js"></script>
+</body>
+</html>
